@@ -1,0 +1,24 @@
+name: MagicSystem
+version: 0.1.0
+main: com.magicsystem.spigot.MagicSystemPlugin
+api-version: 1.21.8
+description: Magic System for Spigot servers
+author: YourName
+
+commands:
+  cast:
+    description: Cast a spell
+    usage: /cast <spell>
+    permission: magicsystem.cast
+  mana:
+    description: Check or set mana
+    usage: /mana [player] [amount]
+    permission: magicsystem.mana
+
+permissions:
+  magicsystem.cast:
+    description: Allows casting spells
+    default: true
+  magicsystem.mana:
+    description: Allows mana management
+    default: op
